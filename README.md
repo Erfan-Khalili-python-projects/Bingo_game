@@ -11,12 +11,6 @@ A simple **number guessing game** built with Python and OOP.
 * Input validation
 * Simple terminal interface
 
-## Run
-
-```bash
-python main.py
-```
-
 ## Commands
 
 ```text
